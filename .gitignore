@@ -1,0 +1,12 @@
+features/__pycache__/
+gui/__pycache__/
+ui/__pycache__/
+venv/
+.ruff_cache/
+__pycache__/
+.env
+
+
+
+
+
